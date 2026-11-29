@@ -228,6 +228,9 @@
     <EmbeddedResource Include="FrmProveedor.resx">
       <DependentUpon>FrmProveedor.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FrmSolicitud.resx">
+      <DependentUpon>FrmSolicitud.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FrmTrabajador.resx">
       <DependentUpon>FrmTrabajador.cs</DependentUpon>
     </EmbeddedResource>
@@ -247,6 +250,9 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\WhatsApp Image 2026-11-28 at 11.26.56 PM.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\WhatsApp Image 2026-11-29 at 11.11.37 AM.jpeg" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
