@@ -60,9 +60,11 @@ namespace CapaPresentacion
             this.lblDescripcion = new System.Windows.Forms.Label();
             this.pnlContenido = new System.Windows.Forms.Panel();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.lblMarcaAgua = new System.Windows.Forms.Label();
             this.menuPrincipal.SuspendLayout();
             this.barraEstado.SuspendLayout();
             this.pnlBienvenida.SuspendLayout();
+            this.pnlContenido.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -73,9 +75,9 @@ namespace CapaPresentacion
             this.mnuSolicitudes,
             this.mnuAtencion,
             this.mnuCobranza,
-            this.mnuAbastecimiento,
             this.mnuMantenedores,
             this.mnuConsultas,
+            this.mnuAbastecimiento,
             this.mnuSesion});
             this.menuPrincipal.Location = new System.Drawing.Point(0, 0);
             this.menuPrincipal.Name = "menuPrincipal";
@@ -94,8 +96,8 @@ namespace CapaPresentacion
             // mnuRegistrarSolicitud
             // 
             this.mnuRegistrarSolicitud.Name = "mnuRegistrarSolicitud";
-            this.mnuRegistrarSolicitud.Size = new System.Drawing.Size(416, 26);
-            this.mnuRegistrarSolicitud.Text = "Registrar y confirmar solicitud (CUS-01 / CUS-03)";
+            this.mnuRegistrarSolicitud.Size = new System.Drawing.Size(332, 26);
+            this.mnuRegistrarSolicitud.Text = "Registra solicitud (CUS-01 / CUS-03)";
             this.mnuRegistrarSolicitud.Click += new System.EventHandler(this.mnuRegistrarSolicitud_Click);
             // 
             // mnuDisponibilidad
@@ -302,14 +304,14 @@ namespace CapaPresentacion
             // mnuCerrarSesion
             // 
             this.mnuCerrarSesion.Name = "mnuCerrarSesion";
-            this.mnuCerrarSesion.Size = new System.Drawing.Size(200, 26);
+            this.mnuCerrarSesion.Size = new System.Drawing.Size(224, 26);
             this.mnuCerrarSesion.Text = "Cerrar sesion";
             this.mnuCerrarSesion.Click += new System.EventHandler(this.mnuCerrarSesion_Click);
             // 
             // mnuSalir
             // 
             this.mnuSalir.Name = "mnuSalir";
-            this.mnuSalir.Size = new System.Drawing.Size(200, 26);
+            this.mnuSalir.Size = new System.Drawing.Size(224, 26);
             this.mnuSalir.Text = "Salir del sistema";
             this.mnuSalir.Click += new System.EventHandler(this.mnuSalir_Click);
             // 
@@ -372,17 +374,18 @@ namespace CapaPresentacion
             // lblNombreSistema
             // 
             this.lblNombreSistema.AutoSize = true;
-            this.lblNombreSistema.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold);
+            this.lblNombreSistema.Font = new System.Drawing.Font("Arial Rounded MT Bold", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblNombreSistema.ForeColor = System.Drawing.Color.White;
             this.lblNombreSistema.Location = new System.Drawing.Point(24, 14);
             this.lblNombreSistema.Name = "lblNombreSistema";
-            this.lblNombreSistema.Size = new System.Drawing.Size(275, 41);
+            this.lblNombreSistema.Size = new System.Drawing.Size(275, 34);
             this.lblNombreSistema.TabIndex = 0;
             this.lblNombreSistema.Text = "Sistema Don Willy";
             // 
             // lblDescripcion
             // 
             this.lblDescripcion.AutoSize = true;
+            this.lblDescripcion.BackColor = System.Drawing.Color.Black;
             this.lblDescripcion.ForeColor = System.Drawing.Color.Gainsboro;
             this.lblDescripcion.Location = new System.Drawing.Point(27, 52);
             this.lblDescripcion.Name = "lblDescripcion";
@@ -392,8 +395,10 @@ namespace CapaPresentacion
             // 
             // pnlContenido
             // 
-            this.pnlContenido.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(240)))), ((int)(((byte)(235)))));
+            this.pnlContenido.BackColor = System.Drawing.Color.Transparent;
+            this.pnlContenido.Controls.Add(this.lblMarcaAgua);
             this.pnlContenido.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlContenido.ForeColor = System.Drawing.Color.Silver;
             this.pnlContenido.Location = new System.Drawing.Point(280, 108);
             this.pnlContenido.Name = "pnlContenido";
             this.pnlContenido.Padding = new System.Windows.Forms.Padding(10);
@@ -411,6 +416,19 @@ namespace CapaPresentacion
             this.pictureBox1.TabIndex = 4;
             this.pictureBox1.TabStop = false;
             this.pictureBox1.Click += new System.EventHandler(this.pictureBox1_Click);
+            // 
+            // lblMarcaAgua
+            // 
+            this.lblMarcaAgua.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.lblMarcaAgua.Font = new System.Drawing.Font("Georgia", 19.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(238)));
+            this.lblMarcaAgua.ForeColor = System.Drawing.Color.RoyalBlue;
+            this.lblMarcaAgua.Location = new System.Drawing.Point(10, 10);
+            this.lblMarcaAgua.Name = "lblMarcaAgua";
+            this.lblMarcaAgua.Size = new System.Drawing.Size(700, 446);
+            this.lblMarcaAgua.TabIndex = 0;
+            this.lblMarcaAgua.Text = "«Dios guía nuestro camino, bendice nuestro trabajo y acompaña cada paso que damos" +
+    "».\nDON WILLY · SISTEMA DE GESTIÓN";
+            this.lblMarcaAgua.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
             // FrmPrincipal
             // 
@@ -436,6 +454,7 @@ namespace CapaPresentacion
             this.barraEstado.PerformLayout();
             this.pnlBienvenida.ResumeLayout(false);
             this.pnlBienvenida.PerformLayout();
+            this.pnlContenido.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
@@ -486,5 +505,6 @@ namespace CapaPresentacion
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.Panel pnlContenido;
         private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabel1;
+        private System.Windows.Forms.Label lblMarcaAgua;
     }
 }

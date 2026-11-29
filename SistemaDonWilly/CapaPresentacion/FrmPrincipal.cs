@@ -24,6 +24,12 @@ namespace CapaPresentacion
             lblPerfilesSesion.Text = "Perfil: " + PerfilesTexto();
             lblFecha.Text = DateTime.Now.ToString("dddd dd/MM/yyyy");
             AplicarPermisos();
+
+            // Mostrar marca de agua al iniciar
+            pnlContenido.Controls.Clear();
+            pnlContenido.Controls.Add(lblMarcaAgua);
+            lblMarcaAgua.Dock = DockStyle.Fill;
+            lblMarcaAgua.BringToFront();
         }
 
         #region permisos
