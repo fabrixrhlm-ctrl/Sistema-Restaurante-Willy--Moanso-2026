@@ -587,7 +587,7 @@ GO
    CUS-01 / CUS-02 / CUS-03  SOLICITUDES       (RF-01)
    ============================================================ */
 
-CREATE PROCEDURE spRegistrarSolicitud
+ALTER PROCEDURE spRegistrarSolicitud
 (
     @modalidad NVARCHAR(10), @idMesa INT, @idTrabajador INT,
     @detalle TipoDetallePedido READONLY
@@ -605,7 +605,7 @@ BEGIN
 
         INSERT INTO Pedido (modalidad, idMesa, idTrabajadorReg, estSolicitud, estAtencion, estPago, total)
         VALUES (@modalidad, CASE WHEN @modalidad = 'MESA' THEN @idMesa ELSE NULL END,
-                @idTrabajador, 'PENDIENTE', 'SIN_INICIAR', 'PENDIENTE', 0);
+                @idTrabajador, 'CONFIRMADA', 'SIN_INICIAR', 'PENDIENTE', 0);
 
         DECLARE @idPedido INT = SCOPE_IDENTITY();
 

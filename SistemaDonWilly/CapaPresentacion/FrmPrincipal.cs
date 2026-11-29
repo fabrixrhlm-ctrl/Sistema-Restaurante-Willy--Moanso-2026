@@ -54,7 +54,7 @@ namespace CapaPresentacion
             bool almacen = entSesion.TienePerfil(entSesion.PERFIL_ALMACEN);
 
             mnuRegistrarSolicitud.Visible = mesera || cajera;
-            mnuDisponibilidad.Visible = cocina;
+        
             mnuSolicitudes.Visible = mesera || cajera || cocina;
 
             mnuPreparacion.Visible = cocina;
@@ -131,7 +131,7 @@ namespace CapaPresentacion
         }
 
         private void mnuRegistrarSolicitud_Click(object sender, EventArgs e) { Abrir(new FrmSolicitud()); }
-        private void mnuDisponibilidad_Click(object sender, EventArgs e) { Abrir(new FrmDisponibilidad()); }
+       
         private void mnuPreparacion_Click(object sender, EventArgs e) { Abrir(new FrmPreparacion()); }
         private void mnuDespacho_Click(object sender, EventArgs e) { Abrir(new FrmDespacho()); }
         private void mnuCobro_Click(object sender, EventArgs e) { Abrir(new FrmCobro()); }

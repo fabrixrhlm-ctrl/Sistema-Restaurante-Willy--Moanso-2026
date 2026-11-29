@@ -21,7 +21,6 @@ namespace CapaPresentacion
             this.menuPrincipal = new System.Windows.Forms.MenuStrip();
             this.mnuSolicitudes = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuRegistrarSolicitud = new System.Windows.Forms.ToolStripMenuItem();
-            this.mnuDisponibilidad = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuAtencion = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuPreparacion = new System.Windows.Forms.ToolStripMenuItem();
             this.mnuDespacho = new System.Windows.Forms.ToolStripMenuItem();
@@ -87,8 +86,7 @@ namespace CapaPresentacion
             // mnuSolicitudes
             // 
             this.mnuSolicitudes.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.mnuRegistrarSolicitud,
-            this.mnuDisponibilidad});
+            this.mnuRegistrarSolicitud});
             this.mnuSolicitudes.Name = "mnuSolicitudes";
             this.mnuSolicitudes.Size = new System.Drawing.Size(95, 24);
             this.mnuSolicitudes.Text = "&Solicitudes";
@@ -99,13 +97,6 @@ namespace CapaPresentacion
             this.mnuRegistrarSolicitud.Size = new System.Drawing.Size(332, 26);
             this.mnuRegistrarSolicitud.Text = "Registra solicitud (CUS-01 / CUS-03)";
             this.mnuRegistrarSolicitud.Click += new System.EventHandler(this.mnuRegistrarSolicitud_Click);
-            // 
-            // mnuDisponibilidad
-            // 
-            this.mnuDisponibilidad.Name = "mnuDisponibilidad";
-            this.mnuDisponibilidad.Size = new System.Drawing.Size(416, 26);
-            this.mnuDisponibilidad.Text = "Responder disponibilidad (CUS-02)";
-            this.mnuDisponibilidad.Click += new System.EventHandler(this.mnuDisponibilidad_Click);
             // 
             // mnuAtencion
             // 
@@ -466,7 +457,6 @@ namespace CapaPresentacion
         private System.Windows.Forms.MenuStrip menuPrincipal;
         private System.Windows.Forms.ToolStripMenuItem mnuSolicitudes;
         private System.Windows.Forms.ToolStripMenuItem mnuRegistrarSolicitud;
-        private System.Windows.Forms.ToolStripMenuItem mnuDisponibilidad;
         private System.Windows.Forms.ToolStripMenuItem mnuAtencion;
         private System.Windows.Forms.ToolStripMenuItem mnuPreparacion;
         private System.Windows.Forms.ToolStripMenuItem mnuDespacho;

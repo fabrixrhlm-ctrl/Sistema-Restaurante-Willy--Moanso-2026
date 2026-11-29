@@ -199,6 +199,7 @@
             this.Controls.Add(this.lblNota);
             this.Controls.Add(this.btnSalir);
             this.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.ForeColor = System.Drawing.Color.Black;
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;
             this.Name = "FrmConsultaAbastecimiento";

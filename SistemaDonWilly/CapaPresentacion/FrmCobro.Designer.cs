@@ -33,6 +33,7 @@
             this.lblSaldoTxt = new System.Windows.Forms.Label();
             this.lblSaldo = new System.Windows.Forms.Label();
             this.grpCobro = new System.Windows.Forms.GroupBox();
+            this.btnImprimirPrecuenta = new System.Windows.Forms.Button();
             this.lblMedio = new System.Windows.Forms.Label();
             this.cboMedio = new System.Windows.Forms.ComboBox();
             this.lblImporte = new System.Windows.Forms.Label();
@@ -47,7 +48,6 @@
             this.btnCobrar = new System.Windows.Forms.Button();
             this.btnActualizar = new System.Windows.Forms.Button();
             this.btnSalir = new System.Windows.Forms.Button();
-            this.btnImprimirPrecuenta = new System.Windows.Forms.Button();
             this.pnlTitulo.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvPedidos)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvDetalle)).BeginInit();
@@ -82,7 +82,7 @@
             // lblPedidos
             // 
             this.lblPedidos.AutoSize = true;
-            this.lblPedidos.Location = new System.Drawing.Point(20, 62);
+            this.lblPedidos.Location = new System.Drawing.Point(17, 61);
             this.lblPedidos.Name = "lblPedidos";
             this.lblPedidos.Size = new System.Drawing.Size(138, 20);
             this.lblPedidos.TabIndex = 1;
@@ -110,7 +110,7 @@
             // lblDetalle
             // 
             this.lblDetalle.AutoSize = true;
-            this.lblDetalle.Location = new System.Drawing.Point(20, 262);
+            this.lblDetalle.Location = new System.Drawing.Point(17, 261);
             this.lblDetalle.Name = "lblDetalle";
             this.lblDetalle.Size = new System.Drawing.Size(268, 20);
             this.lblDetalle.TabIndex = 3;
@@ -137,7 +137,7 @@
             // lblPagos
             // 
             this.lblPagos.AutoSize = true;
-            this.lblPagos.Location = new System.Drawing.Point(20, 442);
+            this.lblPagos.Location = new System.Drawing.Point(17, 441);
             this.lblPagos.Name = "lblPagos";
             this.lblPagos.Size = new System.Drawing.Size(129, 20);
             this.lblPagos.TabIndex = 5;
@@ -169,7 +169,7 @@
             this.grpSaldo.Controls.Add(this.lblPagado);
             this.grpSaldo.Controls.Add(this.lblSaldoTxt);
             this.grpSaldo.Controls.Add(this.lblSaldo);
-            this.grpSaldo.Location = new System.Drawing.Point(600, 49);
+            this.grpSaldo.Location = new System.Drawing.Point(597, 48);
             this.grpSaldo.Name = "grpSaldo";
             this.grpSaldo.Size = new System.Drawing.Size(340, 130);
             this.grpSaldo.TabIndex = 7;
@@ -251,12 +251,24 @@
             this.grpCobro.Controls.Add(this.txtReferencia);
             this.grpCobro.Controls.Add(this.lblNotaYape);
             this.grpCobro.Controls.Add(this.btnCobrar);
-            this.grpCobro.Location = new System.Drawing.Point(600, 189);
+            this.grpCobro.Location = new System.Drawing.Point(597, 188);
             this.grpCobro.Name = "grpCobro";
             this.grpCobro.Size = new System.Drawing.Size(340, 325);
             this.grpCobro.TabIndex = 14;
             this.grpCobro.TabStop = false;
             this.grpCobro.Text = "  Registrar cobro (CUS-06)  ";
+            // 
+            // btnImprimirPrecuenta
+            // 
+            this.btnImprimirPrecuenta.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnImprimirPrecuenta.ForeColor = System.Drawing.Color.Red;
+            this.btnImprimirPrecuenta.Location = new System.Drawing.Point(15, 245);
+            this.btnImprimirPrecuenta.Name = "btnImprimirPrecuenta";
+            this.btnImprimirPrecuenta.Size = new System.Drawing.Size(310, 34);
+            this.btnImprimirPrecuenta.TabIndex = 27;
+            this.btnImprimirPrecuenta.Text = "🖨️ Imprimir Precuenta";
+            this.btnImprimirPrecuenta.UseVisualStyleBackColor = true;
+            this.btnImprimirPrecuenta.Click += new System.EventHandler(this.btnImprimirPrecuenta_Click);
             // 
             // lblMedio
             // 
@@ -379,7 +391,7 @@
             // 
             // btnActualizar
             // 
-            this.btnActualizar.Location = new System.Drawing.Point(600, 533);
+            this.btnActualizar.Location = new System.Drawing.Point(597, 532);
             this.btnActualizar.Name = "btnActualizar";
             this.btnActualizar.Size = new System.Drawing.Size(164, 30);
             this.btnActualizar.TabIndex = 27;
@@ -390,25 +402,13 @@
             // btnSalir
             // 
             this.btnSalir.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this.btnSalir.Location = new System.Drawing.Point(840, 533);
+            this.btnSalir.Location = new System.Drawing.Point(837, 532);
             this.btnSalir.Name = "btnSalir";
             this.btnSalir.Size = new System.Drawing.Size(100, 30);
             this.btnSalir.TabIndex = 28;
             this.btnSalir.Text = "Salir";
             this.btnSalir.UseVisualStyleBackColor = true;
             this.btnSalir.Click += new System.EventHandler(this.btnSalir_Click);
-            // 
-            // btnImprimirPrecuenta
-            // 
-            this.btnImprimirPrecuenta.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.btnImprimirPrecuenta.ForeColor = System.Drawing.Color.Red;
-            this.btnImprimirPrecuenta.Location = new System.Drawing.Point(15, 245);
-            this.btnImprimirPrecuenta.Name = "btnImprimirPrecuenta";
-            this.btnImprimirPrecuenta.Size = new System.Drawing.Size(310, 34);
-            this.btnImprimirPrecuenta.TabIndex = 27;
-            this.btnImprimirPrecuenta.Text = "🖨️ Imprimir Precuenta";
-            this.btnImprimirPrecuenta.UseVisualStyleBackColor = true;
-            this.btnImprimirPrecuenta.Click += new System.EventHandler(this.btnImprimirPrecuenta_Click);
             // 
             // FrmCobro
             // 
@@ -428,6 +428,7 @@
             this.Controls.Add(this.btnActualizar);
             this.Controls.Add(this.btnSalir);
             this.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.ForeColor = System.Drawing.Color.Black;
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;
             this.Name = "FrmCobro";

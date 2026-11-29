@@ -81,26 +81,7 @@ namespace CapaAccesoDatos
             return ListarPedidos("spListarSolicitudRespondida", null);
         }
 
-        public void ResponderDisponibilidad(entRespuestaDisponibilidad r)
-        {
-            SqlConnection cn = Conexion.Instancia.Conectar();
-            SqlCommand cmd = new SqlCommand("spResponderDisponibilidad", cn);
-            cmd.CommandType = CommandType.StoredProcedure;
-            cmd.Parameters.AddWithValue("@idPedido", r.idPedido);
-            cmd.Parameters.AddWithValue("@idTrabajador", r.idTrabajador);
-            cmd.Parameters.AddWithValue("@resultado", r.resultado);
-            cmd.Parameters.AddWithValue("@observacion", r.observacion ?? string.Empty);
-
-            try
-            {
-                cn.Open();
-                cmd.ExecuteNonQuery();
-            }
-            finally
-            {
-                cn.Close();
-            }
-        }
+       
 
         public void ConfirmarSolicitud(int idPedido)
         {

@@ -65,26 +65,7 @@ namespace CapaLogicaNegocio
         }
 
         /// <summary>CUS-02: cocina responde si puede atender la solicitud.</summary>
-        public void ResponderDisponibilidad(int idPedido, bool favorable, string observacion)
-        {
-            ExigirPerfil(entSesion.PERFIL_COCINA);
-            Validacion.Seleccionado(idPedido, "una solicitud pendiente");
-
-            if (!favorable)
-            {
-                Validacion.Requerido(observacion, "faltantes y alternativas");
-            }
-
-            entRespuestaDisponibilidad r = new entRespuestaDisponibilidad();
-            r.idPedido = idPedido;
-            r.idTrabajador = entSesion.idTrabajador;
-            r.resultado = favorable ? "FAVORABLE" : "FALTANTES";
-            r.observacion = Validacion.Limpiar(observacion);
-
-            datPedido.Instancia.ResponderDisponibilidad(r);
-            datConsulta.Instancia.RegistrarAuditoria(entSesion.nomUsuario, "Pedido", idPedido,
-                "RESPUESTA_COCINA", r.resultado);
-        }
+       
 
         /// <summary>CUS-03: confirma el pedido con sus precios aplicados.</summary>
         public void ConfirmarSolicitud(int idPedido)
