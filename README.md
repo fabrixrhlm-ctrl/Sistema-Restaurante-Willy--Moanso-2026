@@ -19,18 +19,17 @@ Proyecto en C# (.NET Framework 4.8.1, Windows Forms) con arquitectura en 4 capas
    2. `BaseDatos/02_Procedimientos.sql`
    3. `BaseDatos/03_DatosIniciales.sql`
 2. Abrir `SistemaDonWilly.sln` con Visual Studio 2019 o 2022.
-3. En `CapaPresentacion/App.config`, ajustar la cadena de conexión `BD_DonWilly` si tu servidor no es `.` (por ejemplo `.\SQLEXPRESS`).
+3. En `CapaPresentacion/App.config`, ajustar la cadena de conexión `BD_DonWilly` si tu servidor no es `.` (por ejemplo `.\SQLEXPRESS`).el nombre de tu servidor SQL
 4. Clic derecho en `CapaPresentacion` > **Establecer como proyecto de inicio**, y ejecutar con **F5**.
 
 ## Usuarios de prueba
 
-| Usuario | Clave | Perfil | Pantallas disponibles |
-|---|---|---|---|
-| admin | admin123 | ADMINISTRADOR | Todas |
-| mesera | mesera123 | MESERA | Solicitud de pedido, disponibilidad, despacho, consultas |
-| cocina | cocina123 | COCINA | Disponibilidad, preparación, consultas |
-| cajera | cajera123 | CAJERA | Cobro, consulta de cobros |
-| almacen | almacen123 | ALMACEN | Requerimiento, compra, recepción, diferencias, consulta de abastecimiento |
+| Usuario  | Clave    | Perfil | Pantallas disponibles |
+| admin    | admin123 | ADMINISTRADOR | Todas |
+| mesera   | mesera123| MESERA | Solicitud de pedido, disponibilidad, despacho, consultas |
+| cocina   | cocina123| COCINA | Disponibilidad, preparación, consultas |
+| cajera   | cajera123| CAJERA | Cobro, consulta de cobros |
+| almacen  | almacen123| ALMACEN| Requerimiento, compra, recepción, diferencias, consulta de abastecimiento |
 
 ## Correspondencia con el informe
 
