@@ -62,7 +62,7 @@ namespace CapaPresentacion
             this.lblTitulo.ForeColor = System.Drawing.Color.White;
             this.lblTitulo.Location = new System.Drawing.Point(15, 12);
             this.lblTitulo.Name = "lblTitulo";
-            this.lblTitulo.Size = new System.Drawing.Size(353, 25);
+            this.lblTitulo.Size = new System.Drawing.Size(448, 32);
             this.lblTitulo.TabIndex = 0;
             this.lblTitulo.Text = "Mantenedor de proveedores (CUS-14)";
             // 
@@ -71,7 +71,7 @@ namespace CapaPresentacion
             this.lblBuscar.AutoSize = true;
             this.lblBuscar.Location = new System.Drawing.Point(20, 74);
             this.lblBuscar.Name = "lblBuscar";
-            this.lblBuscar.Size = new System.Drawing.Size(45, 15);
+            this.lblBuscar.Size = new System.Drawing.Size(55, 20);
             this.lblBuscar.TabIndex = 1;
             this.lblBuscar.Text = "Buscar:";
             // 
@@ -79,7 +79,7 @@ namespace CapaPresentacion
             // 
             this.txtBuscar.Location = new System.Drawing.Point(75, 70);
             this.txtBuscar.Name = "txtBuscar";
-            this.txtBuscar.Size = new System.Drawing.Size(240, 23);
+            this.txtBuscar.Size = new System.Drawing.Size(240, 27);
             this.txtBuscar.TabIndex = 2;
             // 
             // btnBuscar
@@ -109,11 +109,13 @@ namespace CapaPresentacion
             this.dgvLista.AllowUserToResizeRows = false;
             this.dgvLista.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvLista.BackgroundColor = System.Drawing.Color.White;
+            this.dgvLista.ColumnHeadersHeight = 29;
             this.dgvLista.Location = new System.Drawing.Point(20, 106);
             this.dgvLista.MultiSelect = false;
             this.dgvLista.Name = "dgvLista";
             this.dgvLista.ReadOnly = true;
             this.dgvLista.RowHeadersVisible = false;
+            this.dgvLista.RowHeadersWidth = 51;
             this.dgvLista.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dgvLista.Size = new System.Drawing.Size(880, 210);
             this.dgvLista.TabIndex = 5;
@@ -142,7 +144,7 @@ namespace CapaPresentacion
             this.lblRazonSocial.AutoSize = true;
             this.lblRazonSocial.Location = new System.Drawing.Point(20, 36);
             this.lblRazonSocial.Name = "lblRazonSocial";
-            this.lblRazonSocial.Size = new System.Drawing.Size(75, 15);
+            this.lblRazonSocial.Size = new System.Drawing.Size(95, 20);
             this.lblRazonSocial.TabIndex = 7;
             this.lblRazonSocial.Text = "Razón social:";
             // 
@@ -151,7 +153,7 @@ namespace CapaPresentacion
             this.txtRazonSocial.Location = new System.Drawing.Point(130, 32);
             this.txtRazonSocial.MaxLength = 100;
             this.txtRazonSocial.Name = "txtRazonSocial";
-            this.txtRazonSocial.Size = new System.Drawing.Size(280, 23);
+            this.txtRazonSocial.Size = new System.Drawing.Size(280, 27);
             this.txtRazonSocial.TabIndex = 8;
             // 
             // lblDocumento
@@ -159,7 +161,7 @@ namespace CapaPresentacion
             this.lblDocumento.AutoSize = true;
             this.lblDocumento.Location = new System.Drawing.Point(450, 36);
             this.lblDocumento.Name = "lblDocumento";
-            this.lblDocumento.Size = new System.Drawing.Size(73, 15);
+            this.lblDocumento.Size = new System.Drawing.Size(90, 20);
             this.lblDocumento.TabIndex = 9;
             this.lblDocumento.Text = "Documento:";
             // 
@@ -168,7 +170,7 @@ namespace CapaPresentacion
             this.txtDocumento.Location = new System.Drawing.Point(560, 32);
             this.txtDocumento.MaxLength = 15;
             this.txtDocumento.Name = "txtDocumento";
-            this.txtDocumento.Size = new System.Drawing.Size(160, 23);
+            this.txtDocumento.Size = new System.Drawing.Size(160, 27);
             this.txtDocumento.TabIndex = 10;
             // 
             // lblDireccion
@@ -176,7 +178,7 @@ namespace CapaPresentacion
             this.lblDireccion.AutoSize = true;
             this.lblDireccion.Location = new System.Drawing.Point(20, 70);
             this.lblDireccion.Name = "lblDireccion";
-            this.lblDireccion.Size = new System.Drawing.Size(60, 15);
+            this.lblDireccion.Size = new System.Drawing.Size(75, 20);
             this.lblDireccion.TabIndex = 11;
             this.lblDireccion.Text = "Dirección:";
             // 
@@ -185,7 +187,7 @@ namespace CapaPresentacion
             this.txtDireccion.Location = new System.Drawing.Point(130, 66);
             this.txtDireccion.MaxLength = 120;
             this.txtDireccion.Name = "txtDireccion";
-            this.txtDireccion.Size = new System.Drawing.Size(280, 23);
+            this.txtDireccion.Size = new System.Drawing.Size(280, 27);
             this.txtDireccion.TabIndex = 12;
             // 
             // lblTelefono
@@ -193,7 +195,7 @@ namespace CapaPresentacion
             this.lblTelefono.AutoSize = true;
             this.lblTelefono.Location = new System.Drawing.Point(450, 70);
             this.lblTelefono.Name = "lblTelefono";
-            this.lblTelefono.Size = new System.Drawing.Size(56, 15);
+            this.lblTelefono.Size = new System.Drawing.Size(70, 20);
             this.lblTelefono.TabIndex = 13;
             this.lblTelefono.Text = "Teléfono:";
             // 
@@ -202,7 +204,7 @@ namespace CapaPresentacion
             this.txtTelefono.Location = new System.Drawing.Point(560, 66);
             this.txtTelefono.MaxLength = 15;
             this.txtTelefono.Name = "txtTelefono";
-            this.txtTelefono.Size = new System.Drawing.Size(160, 23);
+            this.txtTelefono.Size = new System.Drawing.Size(160, 27);
             this.txtTelefono.TabIndex = 14;
             // 
             // btnNuevo
@@ -273,7 +275,7 @@ namespace CapaPresentacion
             this.lblEstadoRegistro.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(122)))), ((int)(((byte)(46)))), ((int)(((byte)(22)))));
             this.lblEstadoRegistro.Location = new System.Drawing.Point(364, 483);
             this.lblEstadoRegistro.Name = "lblEstadoRegistro";
-            this.lblEstadoRegistro.Size = new System.Drawing.Size(0, 15);
+            this.lblEstadoRegistro.Size = new System.Drawing.Size(0, 20);
             this.lblEstadoRegistro.TabIndex = 21;
             // 
             // FrmProveedor
@@ -298,6 +300,7 @@ namespace CapaPresentacion
             this.Controls.Add(this.btnSalir);
             this.Controls.Add(this.lblEstadoRegistro);
             this.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.ForeColor = System.Drawing.Color.Black;
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;
             this.Name = "FrmProveedor";

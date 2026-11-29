@@ -53,9 +53,9 @@ namespace CapaPresentacion
             this.lblTitulo.ForeColor = System.Drawing.Color.White;
             this.lblTitulo.Location = new System.Drawing.Point(15, 12);
             this.lblTitulo.Name = "lblTitulo";
-            this.lblTitulo.Size = new System.Drawing.Size(374, 32);
+            this.lblTitulo.Size = new System.Drawing.Size(333, 32);
             this.lblTitulo.TabIndex = 0;
-            this.lblTitulo.Text = "Registrar despacho??? (CUS-05)";
+            this.lblTitulo.Text = "Registrar despacho(CUS-05)";
             // 
             // lblPedidos
             // 
@@ -200,6 +200,7 @@ namespace CapaPresentacion
             this.Controls.Add(this.btnActualizar);
             this.Controls.Add(this.btnSalir);
             this.Font = new System.Drawing.Font("Segoe UI", 9F);
+            this.ForeColor = System.Drawing.Color.Black;
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.MaximizeBox = false;
             this.Name = "FrmDespacho";
