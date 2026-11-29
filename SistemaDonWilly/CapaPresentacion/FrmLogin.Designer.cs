@@ -41,7 +41,7 @@ namespace CapaPresentacion
             this.pnlTitulo.Dock = System.Windows.Forms.DockStyle.Top;
             this.pnlTitulo.Location = new System.Drawing.Point(0, 0);
             this.pnlTitulo.Name = "pnlTitulo";
-            this.pnlTitulo.Size = new System.Drawing.Size(390, 48);
+            this.pnlTitulo.Size = new System.Drawing.Size(410, 62);
             this.pnlTitulo.TabIndex = 0;
             // 
             // lblTitulo
@@ -51,7 +51,7 @@ namespace CapaPresentacion
             this.lblTitulo.ForeColor = System.Drawing.Color.White;
             this.lblTitulo.Location = new System.Drawing.Point(3, 0);
             this.lblTitulo.Name = "lblTitulo";
-            this.lblTitulo.Size = new System.Drawing.Size(172, 25);
+            this.lblTitulo.Size = new System.Drawing.Size(222, 32);
             this.lblTitulo.TabIndex = 0;
             this.lblTitulo.Text = "Sistema Don Willy";
             // 
@@ -59,27 +59,27 @@ namespace CapaPresentacion
             // 
             this.lblSubtitulo.AutoSize = true;
             this.lblSubtitulo.ForeColor = System.Drawing.Color.White;
-            this.lblSubtitulo.Location = new System.Drawing.Point(3, 25);
+            this.lblSubtitulo.Location = new System.Drawing.Point(12, 32);
             this.lblSubtitulo.Name = "lblSubtitulo";
-            this.lblSubtitulo.Size = new System.Drawing.Size(281, 15);
+            this.lblSubtitulo.Size = new System.Drawing.Size(394, 20);
             this.lblSubtitulo.TabIndex = 1;
-            this.lblSubtitulo.Text = "RESTAURANTE · BUEN SABOR EN CADA MOMENTO";
+            this.lblSubtitulo.Text = "🍽️RESTAURANTE🛎️ · BUEN SABOR EN CADA MOMENTO";
             // 
             // lblUsuario
             // 
             this.lblUsuario.AutoSize = true;
             this.lblUsuario.Location = new System.Drawing.Point(30, 118);
             this.lblUsuario.Name = "lblUsuario";
-            this.lblUsuario.Size = new System.Drawing.Size(50, 15);
+            this.lblUsuario.Size = new System.Drawing.Size(83, 20);
             this.lblUsuario.TabIndex = 2;
-            this.lblUsuario.Text = "Usuario:";
+            this.lblUsuario.Text = "👤Usuario:";
             // 
             // txtUsuario
             // 
             this.txtUsuario.Location = new System.Drawing.Point(120, 114);
             this.txtUsuario.MaxLength = 30;
             this.txtUsuario.Name = "txtUsuario";
-            this.txtUsuario.Size = new System.Drawing.Size(230, 23);
+            this.txtUsuario.Size = new System.Drawing.Size(230, 27);
             this.txtUsuario.TabIndex = 3;
             // 
             // lblClave
@@ -87,7 +87,7 @@ namespace CapaPresentacion
             this.lblClave.AutoSize = true;
             this.lblClave.Location = new System.Drawing.Point(30, 156);
             this.lblClave.Name = "lblClave";
-            this.lblClave.Size = new System.Drawing.Size(70, 15);
+            this.lblClave.Size = new System.Drawing.Size(86, 20);
             this.lblClave.TabIndex = 4;
             this.lblClave.Text = "Contrasena:";
             // 
@@ -97,7 +97,7 @@ namespace CapaPresentacion
             this.txtClave.MaxLength = 100;
             this.txtClave.Name = "txtClave";
             this.txtClave.PasswordChar = '*';
-            this.txtClave.Size = new System.Drawing.Size(230, 23);
+            this.txtClave.Size = new System.Drawing.Size(230, 27);
             this.txtClave.TabIndex = 5;
             // 
             // lblMensaje
@@ -107,11 +107,12 @@ namespace CapaPresentacion
             this.lblMensaje.Location = new System.Drawing.Point(30, 190);
             this.lblMensaje.MaximumSize = new System.Drawing.Size(330, 34);
             this.lblMensaje.Name = "lblMensaje";
-            this.lblMensaje.Size = new System.Drawing.Size(0, 15);
+            this.lblMensaje.Size = new System.Drawing.Size(0, 20);
             this.lblMensaje.TabIndex = 6;
             // 
             // btnIngresar
             // 
+            this.btnIngresar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnIngresar.Location = new System.Drawing.Point(120, 226);
             this.btnIngresar.Name = "btnIngresar";
             this.btnIngresar.Size = new System.Drawing.Size(110, 32);
@@ -123,6 +124,7 @@ namespace CapaPresentacion
             // btnSalir
             // 
             this.btnSalir.DialogResult = System.Windows.Forms.DialogResult.Cancel;
+            this.btnSalir.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.btnSalir.Location = new System.Drawing.Point(240, 226);
             this.btnSalir.Name = "btnSalir";
             this.btnSalir.Size = new System.Drawing.Size(110, 32);
@@ -137,7 +139,7 @@ namespace CapaPresentacion
             this.label1.ForeColor = System.Drawing.Color.Black;
             this.label1.Location = new System.Drawing.Point(164, 65);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(66, 15);
+            this.label1.Size = new System.Drawing.Size(83, 20);
             this.label1.TabIndex = 9;
             this.label1.Text = "Bienvenido";
             // 
@@ -145,9 +147,9 @@ namespace CapaPresentacion
             // 
             this.label2.AutoSize = true;
             this.label2.ForeColor = System.Drawing.Color.Black;
-            this.label2.Location = new System.Drawing.Point(97, 80);
+            this.label2.Location = new System.Drawing.Point(84, 85);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(212, 15);
+            this.label2.Size = new System.Drawing.Size(266, 20);
             this.label2.TabIndex = 10;
             this.label2.Text = "Ingresa tus credenciales para continuar";
             // 
@@ -155,11 +157,11 @@ namespace CapaPresentacion
             // 
             this.label3.AutoSize = true;
             this.label3.ForeColor = System.Drawing.Color.Black;
-            this.label3.Location = new System.Drawing.Point(97, 261);
+            this.label3.Location = new System.Drawing.Point(30, 276);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(229, 15);
+            this.label3.Size = new System.Drawing.Size(333, 20);
             this.label3.TabIndex = 11;
-            this.label3.Text = "Acceso exclusivo para personal autorizado";
+            this.label3.Text = "🚫Acceso exclusivo para personal autorizado🚫";
             // 
             // FrmLogin
             // 
@@ -167,7 +169,7 @@ namespace CapaPresentacion
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.BackColor = System.Drawing.Color.White;
             this.CancelButton = this.btnSalir;
-            this.ClientSize = new System.Drawing.Size(390, 285);
+            this.ClientSize = new System.Drawing.Size(410, 305);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label2);
             this.Controls.Add(this.label1);

@@ -1,4 +1,4 @@
-namespace CapaPresentacion
+﻿namespace CapaPresentacion
 {
     partial class FrmCobro
     {
@@ -289,7 +289,7 @@ namespace CapaPresentacion
             // nudImporte
             // 
             this.nudImporte.DecimalPlaces = 2;
-            this.nudImporte.Location = new System.Drawing.Point(130, 68);
+            this.nudImporte.Location = new System.Drawing.Point(139, 70);
             this.nudImporte.Maximum = new decimal(new int[] {
             9999900,
             0,
@@ -381,9 +381,9 @@ namespace CapaPresentacion
             // 
             this.btnActualizar.Location = new System.Drawing.Point(600, 533);
             this.btnActualizar.Name = "btnActualizar";
-            this.btnActualizar.Size = new System.Drawing.Size(130, 30);
+            this.btnActualizar.Size = new System.Drawing.Size(164, 30);
             this.btnActualizar.TabIndex = 27;
-            this.btnActualizar.Text = "Actualizar lista";
+            this.btnActualizar.Text = "🔄Actualizar lista";
             this.btnActualizar.UseVisualStyleBackColor = true;
             this.btnActualizar.Click += new System.EventHandler(this.btnActualizar_Click);
             // 
@@ -406,7 +406,7 @@ namespace CapaPresentacion
             this.btnImprimirPrecuenta.Name = "btnImprimirPrecuenta";
             this.btnImprimirPrecuenta.Size = new System.Drawing.Size(310, 34);
             this.btnImprimirPrecuenta.TabIndex = 27;
-            this.btnImprimirPrecuenta.Text = "Imprimir Precuenta";
+            this.btnImprimirPrecuenta.Text = "🖨️ Imprimir Precuenta";
             this.btnImprimirPrecuenta.UseVisualStyleBackColor = true;
             this.btnImprimirPrecuenta.Click += new System.EventHandler(this.btnImprimirPrecuenta_Click);
             // 

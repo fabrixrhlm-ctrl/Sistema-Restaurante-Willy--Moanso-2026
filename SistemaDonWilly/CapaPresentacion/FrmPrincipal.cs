@@ -10,7 +10,9 @@ namespace CapaPresentacion
     /// la capa logica vuelve a comprobar el permiso en cada operacion.
     /// </summary>
     public partial class FrmPrincipal : Form
+
     {
+        private Form formularioActivo = null;
         public FrmPrincipal()
         {
             InitializeComponent();
@@ -86,15 +88,39 @@ namespace CapaPresentacion
         {
             try
             {
-                formulario.ShowDialog(this);
+                // Cerrar el formulario que estaba abierto
+                if (formularioActivo != null)
+                {
+                    formularioActivo.Close();
+                    formularioActivo.Dispose();
+                    formularioActivo = null;
+                }
+
+                // Preparar el nuevo formulario
+                formularioActivo = formulario;
+
+                formulario.TopLevel = false;
+                formulario.FormBorderStyle = FormBorderStyle.None;
+                formulario.Dock = DockStyle.Fill;
+
+                // Limpiar el panel central
+                pnlContenido.Controls.Clear();
+
+                // Integrar el formulario al panel
+                pnlContenido.Controls.Add(formulario);
+
+                // Mostrar formulario
+                formulario.Show();
+                formulario.BringToFront();
             }
             catch (Exception ex)
             {
+                if (formulario != null)
+                    formulario.Dispose();
+
+                formularioActivo = null;
+
                 Util.Error(ex);
-            }
-            finally
-            {
-                formulario.Dispose();
             }
         }
 
