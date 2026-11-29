@@ -1,4 +1,6 @@
 using System;
+using System.Drawing;
+using System.Drawing.Printing;
 using System.Windows.Forms;
 using CapaEntidad;
 using CapaLogicaNegocio;
@@ -214,5 +216,210 @@ namespace CapaPresentacion
         {
             Close();
         }
+
+
+        private void btnImprimirPrecuenta_Click(object sender, EventArgs e)
+        {
+            entPedido p = Seleccionado();
+
+            if (p == null)
+            {
+                Util.Informar("Seleccione un pedido para imprimir la precuenta.");
+                return;
+            }
+
+            if (dgvDetalle.Rows.Count == 0)
+            {
+                Util.Informar("El pedido no tiene productos registrados.");
+                return;
+            }
+
+            try
+            {
+                PrintDocument documento = new PrintDocument();
+
+                documento.DocumentName = "Precuenta - Pedido " + p.idPedido;
+
+                documento.PrintPage += delegate (object origen, PrintPageEventArgs ev)
+                {
+                    Graphics g = ev.Graphics;
+
+                    float x = ev.MarginBounds.Left;
+                    float y = ev.MarginBounds.Top;
+                    float ancho = ev.MarginBounds.Width;
+
+                    using (Font titulo = new Font("Arial", 15, FontStyle.Bold))
+                    using (Font subtitulo = new Font("Arial", 10, FontStyle.Bold))
+                    using (Font normal = new Font("Arial", 9))
+                    using (Font negrita = new Font("Arial", 10, FontStyle.Bold))
+                    using (Font pequeno = new Font("Arial", 8))
+                    using (StringFormat centro = new StringFormat())
+                    using (StringFormat derecha = new StringFormat())
+                    {
+                        centro.Alignment = StringAlignment.Center;
+                        derecha.Alignment = StringAlignment.Far;
+
+                        // ENCABEZADO
+                        g.DrawString("RESTAURANTE DON WILLY",
+                            titulo, Brushes.Black,
+                            new RectangleF(x, y, ancho, 30), centro);
+
+                        y += 35;
+
+                        g.DrawString("PRECUENTA - DETALLE DE CONSUMO",
+                            subtitulo, Brushes.Black,
+                            new RectangleF(x, y, ancho, 20), centro);
+
+                        y += 22;
+
+                        g.DrawString("NO ES COMPROBANTE DE PAGO",
+                            pequeno, Brushes.Black,
+                            new RectangleF(x, y, ancho, 18), centro);
+
+                        y += 30;
+
+                        g.DrawLine(Pens.Black, x, y, x + ancho, y);
+                        y += 10;
+
+                        // DATOS DEL PEDIDO
+                        g.DrawString("Pedido N°: " + p.idPedido,
+                            negrita, Brushes.Black, x, y);
+
+                        y += 20;
+
+                        g.DrawString("Modalidad: " + p.modalidad,
+                            normal, Brushes.Black, x, y);
+
+                        y += 20;
+
+                        if (p.modalidad == "MESA")
+                        {
+                            g.DrawString("Mesa: " + p.mesa,
+                                normal, Brushes.Black, x, y);
+                            y += 20;
+                        }
+
+                        g.DrawString("Fecha: " + DateTime.Now.ToString("dd/MM/yyyy HH:mm"),
+                            normal, Brushes.Black, x, y);
+
+                        y += 30;
+
+                        g.DrawLine(Pens.Black, x, y, x + ancho, y);
+                        y += 10;
+
+                        // ENCABEZADOS DE PRODUCTOS
+                        g.DrawString("PRODUCTO",
+                            negrita, Brushes.Black, x, y);
+
+                        g.DrawString("CANT.",
+                            negrita, Brushes.Black, x + ancho * 0.55f, y);
+
+                        g.DrawString("PRECIO",
+                            negrita, Brushes.Black, x + ancho * 0.68f, y);
+
+                        g.DrawString("TOTAL",
+                            negrita, Brushes.Black,
+                            new RectangleF(x + ancho * 0.82f, y,
+                            ancho * 0.18f, 20), derecha);
+
+                        y += 25;
+
+                        g.DrawLine(Pens.Black, x, y, x + ancho, y);
+                        y += 10;
+
+                        // DETALLE DE PRODUCTOS
+                        foreach (DataGridViewRow fila in dgvDetalle.Rows)
+                        {
+                            if (fila.IsNewRow)
+                                continue;
+
+                            string producto = Convert.ToString(
+                                fila.Cells["producto"].Value);
+
+                            string cantidad = Convert.ToString(
+                                fila.Cells["cantidad"].Value);
+
+                            string precio = Convert.ToDecimal(
+                                fila.Cells["precioAplicado"].Value).ToString("N2");
+
+                            string subtotal = Convert.ToDecimal(
+                                fila.Cells["subtotal"].Value).ToString("N2");
+
+                            g.DrawString(producto, normal,
+                                Brushes.Black,
+                                new RectangleF(x, y, ancho * 0.53f, 35));
+
+                            g.DrawString(cantidad, normal,
+                                Brushes.Black, x + ancho * 0.55f, y);
+
+                            g.DrawString(precio, normal,
+                                Brushes.Black, x + ancho * 0.68f, y);
+
+                            g.DrawString(subtotal, normal,
+                                Brushes.Black,
+                                new RectangleF(x + ancho * 0.82f, y,
+                                ancho * 0.18f, 20), derecha);
+
+                            y += 25;
+                        }
+
+                        y += 10;
+
+                        g.DrawLine(Pens.Black, x, y, x + ancho, y);
+                        y += 15;
+
+                        // RESUMEN
+                        g.DrawString("TOTAL CONSUMO:",
+                            negrita, Brushes.Black, x, y);
+
+                        g.DrawString("S/ " + lblTotal.Text,
+                            negrita, Brushes.Black,
+                            new RectangleF(x, y, ancho, 20), derecha);
+
+                        y += 25;
+
+                        g.DrawString("Pagado: S/ " + lblPagado.Text,
+                            normal, Brushes.Black, x, y);
+
+                        y += 20;
+
+                        g.DrawString("Saldo pendiente: S/ " + lblSaldo.Text,
+                            negrita, Brushes.Black, x, y);
+
+                        y += 35;
+
+                        g.DrawLine(Pens.Black, x, y, x + ancho, y);
+                        y += 15;
+
+                        // PIE DE PRECUENTA
+                        g.DrawString("Por favor, verifique su consumo antes de pagar.",
+                            pequeno, Brushes.Black,
+                            new RectangleF(x, y, ancho, 20), centro);
+
+                        y += 22;
+
+                        g.DrawString("Gracias por su preferencia.",
+                            normal, Brushes.Black,
+                            new RectangleF(x, y, ancho, 20), centro);
+                    }
+
+                    ev.HasMorePages = false;
+                };
+
+                // VISTA PREVIA
+                using (PrintPreviewDialog vista = new PrintPreviewDialog())
+                {
+                    vista.Document = documento;
+                    vista.Width = 900;
+                    vista.Height = 700;
+                    vista.ShowDialog(this);
+                }
+            }
+            catch (Exception ex)
+            {
+                Util.Error(ex);
+            }
+        }
+
     }
 }
