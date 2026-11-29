@@ -1,6 +1,8 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Windows.Forms;
+using System.Drawing;
+using System.Drawing.Printing;
 using CapaEntidad;
 using CapaLogicaNegocio;
 
@@ -13,12 +15,15 @@ namespace CapaPresentacion
     public partial class FrmConsultaCobros : Form
     {
         private const string TODOS = "(Todos)";
+       
 
         public FrmConsultaCobros()
         {
             InitializeComponent();
-        }
 
+           
+        }
+        
         private void FrmConsultaCobros_Load(object sender, EventArgs e)
         {
             try

@@ -58,6 +58,8 @@ namespace CapaPresentacion
             this.lblNombreSistema = new System.Windows.Forms.Label();
             this.lblDescripcion = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.pnlContenido = new System.Windows.Forms.Panel();
+            this.toolStripStatusLabel1 = new System.Windows.Forms.ToolStripStatusLabel();
             this.menuPrincipal.SuspendLayout();
             this.barraEstado.SuspendLayout();
             this.pnlBienvenida.SuspendLayout();
@@ -66,6 +68,7 @@ namespace CapaPresentacion
             // 
             // menuPrincipal
             // 
+            this.menuPrincipal.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.menuPrincipal.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.mnuSolicitudes,
             this.mnuAtencion,
@@ -76,7 +79,7 @@ namespace CapaPresentacion
             this.mnuSesion});
             this.menuPrincipal.Location = new System.Drawing.Point(0, 0);
             this.menuPrincipal.Name = "menuPrincipal";
-            this.menuPrincipal.Size = new System.Drawing.Size(1000, 24);
+            this.menuPrincipal.Size = new System.Drawing.Size(1000, 28);
             this.menuPrincipal.TabIndex = 0;
             // 
             // mnuSolicitudes
@@ -85,20 +88,20 @@ namespace CapaPresentacion
             this.mnuRegistrarSolicitud,
             this.mnuDisponibilidad});
             this.mnuSolicitudes.Name = "mnuSolicitudes";
-            this.mnuSolicitudes.Size = new System.Drawing.Size(76, 20);
+            this.mnuSolicitudes.Size = new System.Drawing.Size(95, 24);
             this.mnuSolicitudes.Text = "&Solicitudes";
             // 
             // mnuRegistrarSolicitud
             // 
             this.mnuRegistrarSolicitud.Name = "mnuRegistrarSolicitud";
-            this.mnuRegistrarSolicitud.Size = new System.Drawing.Size(332, 22);
+            this.mnuRegistrarSolicitud.Size = new System.Drawing.Size(416, 26);
             this.mnuRegistrarSolicitud.Text = "Registrar y confirmar solicitud (CUS-01 / CUS-03)";
             this.mnuRegistrarSolicitud.Click += new System.EventHandler(this.mnuRegistrarSolicitud_Click);
             // 
             // mnuDisponibilidad
             // 
             this.mnuDisponibilidad.Name = "mnuDisponibilidad";
-            this.mnuDisponibilidad.Size = new System.Drawing.Size(332, 22);
+            this.mnuDisponibilidad.Size = new System.Drawing.Size(416, 26);
             this.mnuDisponibilidad.Text = "Responder disponibilidad (CUS-02)";
             this.mnuDisponibilidad.Click += new System.EventHandler(this.mnuDisponibilidad_Click);
             // 
@@ -108,20 +111,20 @@ namespace CapaPresentacion
             this.mnuPreparacion,
             this.mnuDespacho});
             this.mnuAtencion.Name = "mnuAtencion";
-            this.mnuAtencion.Size = new System.Drawing.Size(67, 20);
+            this.mnuAtencion.Size = new System.Drawing.Size(82, 24);
             this.mnuAtencion.Text = "&Atencion";
             // 
             // mnuPreparacion
             // 
             this.mnuPreparacion.Name = "mnuPreparacion";
-            this.mnuPreparacion.Size = new System.Drawing.Size(242, 22);
+            this.mnuPreparacion.Size = new System.Drawing.Size(305, 26);
             this.mnuPreparacion.Text = "Actualizar preparacion (CUS-04)";
             this.mnuPreparacion.Click += new System.EventHandler(this.mnuPreparacion_Click);
             // 
             // mnuDespacho
             // 
             this.mnuDespacho.Name = "mnuDespacho";
-            this.mnuDespacho.Size = new System.Drawing.Size(242, 22);
+            this.mnuDespacho.Size = new System.Drawing.Size(305, 26);
             this.mnuDespacho.Text = "Registrar despacho (CUS-05)";
             this.mnuDespacho.Click += new System.EventHandler(this.mnuDespacho_Click);
             // 
@@ -130,13 +133,13 @@ namespace CapaPresentacion
             this.mnuCobranza.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.mnuCobro});
             this.mnuCobranza.Name = "mnuCobranza";
-            this.mnuCobranza.Size = new System.Drawing.Size(69, 20);
+            this.mnuCobranza.Size = new System.Drawing.Size(86, 24);
             this.mnuCobranza.Text = "&Cobranza";
             // 
             // mnuCobro
             // 
             this.mnuCobro.Name = "mnuCobro";
-            this.mnuCobro.Size = new System.Drawing.Size(254, 22);
+            this.mnuCobro.Size = new System.Drawing.Size(320, 26);
             this.mnuCobro.Text = "Registrar cobro (CUS-06 / CUS-22)";
             this.mnuCobro.Click += new System.EventHandler(this.mnuCobro_Click);
             // 
@@ -149,41 +152,41 @@ namespace CapaPresentacion
             this.mnuRecepcion,
             this.mnuDiferencias});
             this.mnuAbastecimiento.Name = "mnuAbastecimiento";
-            this.mnuAbastecimiento.Size = new System.Drawing.Size(102, 20);
+            this.mnuAbastecimiento.Size = new System.Drawing.Size(127, 24);
             this.mnuAbastecimiento.Text = "A&bastecimiento";
             // 
             // mnuRequerimiento
             // 
             this.mnuRequerimiento.Name = "mnuRequerimiento";
-            this.mnuRequerimiento.Size = new System.Drawing.Size(339, 22);
+            this.mnuRequerimiento.Size = new System.Drawing.Size(425, 26);
             this.mnuRequerimiento.Text = "Elaborar requerimiento semanal (CUS-07)";
             this.mnuRequerimiento.Click += new System.EventHandler(this.mnuRequerimiento_Click);
             // 
             // mnuRevision
             // 
             this.mnuRevision.Name = "mnuRevision";
-            this.mnuRevision.Size = new System.Drawing.Size(339, 22);
+            this.mnuRevision.Size = new System.Drawing.Size(425, 26);
             this.mnuRevision.Text = "Revisar requerimiento semanal (CUS-08)";
             this.mnuRevision.Click += new System.EventHandler(this.mnuRevision_Click);
             // 
             // mnuCompra
             // 
             this.mnuCompra.Name = "mnuCompra";
-            this.mnuCompra.Size = new System.Drawing.Size(339, 22);
+            this.mnuCompra.Size = new System.Drawing.Size(425, 26);
             this.mnuCompra.Text = "Registrar compra de insumos (CUS-09)";
             this.mnuCompra.Click += new System.EventHandler(this.mnuCompra_Click);
             // 
             // mnuRecepcion
             // 
             this.mnuRecepcion.Name = "mnuRecepcion";
-            this.mnuRecepcion.Size = new System.Drawing.Size(339, 22);
+            this.mnuRecepcion.Size = new System.Drawing.Size(425, 26);
             this.mnuRecepcion.Text = "Registrar recepcion de insumos (CUS-10 / CUS-23)";
             this.mnuRecepcion.Click += new System.EventHandler(this.mnuRecepcion_Click);
             // 
             // mnuDiferencias
             // 
             this.mnuDiferencias.Name = "mnuDiferencias";
-            this.mnuDiferencias.Size = new System.Drawing.Size(339, 22);
+            this.mnuDiferencias.Size = new System.Drawing.Size(425, 26);
             this.mnuDiferencias.Text = "Regularizar diferencia de recepcion (CUS-11)";
             this.mnuDiferencias.Click += new System.EventHandler(this.mnuDiferencias_Click);
             // 
@@ -199,60 +202,60 @@ namespace CapaPresentacion
             this.sepMantenedores,
             this.mnuUsuarios});
             this.mnuMantenedores.Name = "mnuMantenedores";
-            this.mnuMantenedores.Size = new System.Drawing.Size(95, 20);
+            this.mnuMantenedores.Size = new System.Drawing.Size(118, 24);
             this.mnuMantenedores.Text = "&Mantenedores";
             // 
             // mnuProductos
             // 
             this.mnuProductos.Name = "mnuProductos";
-            this.mnuProductos.Size = new System.Drawing.Size(232, 22);
+            this.mnuProductos.Size = new System.Drawing.Size(293, 26);
             this.mnuProductos.Text = "Productos (CUS-12)";
             this.mnuProductos.Click += new System.EventHandler(this.mnuProductos_Click);
             // 
             // mnuInsumos
             // 
             this.mnuInsumos.Name = "mnuInsumos";
-            this.mnuInsumos.Size = new System.Drawing.Size(232, 22);
+            this.mnuInsumos.Size = new System.Drawing.Size(293, 26);
             this.mnuInsumos.Text = "Insumos (CUS-13)";
             this.mnuInsumos.Click += new System.EventHandler(this.mnuInsumos_Click);
             // 
             // mnuProveedores
             // 
             this.mnuProveedores.Name = "mnuProveedores";
-            this.mnuProveedores.Size = new System.Drawing.Size(232, 22);
+            this.mnuProveedores.Size = new System.Drawing.Size(293, 26);
             this.mnuProveedores.Text = "Proveedores (CUS-14)";
             this.mnuProveedores.Click += new System.EventHandler(this.mnuProveedores_Click);
             // 
             // mnuMesas
             // 
             this.mnuMesas.Name = "mnuMesas";
-            this.mnuMesas.Size = new System.Drawing.Size(232, 22);
+            this.mnuMesas.Size = new System.Drawing.Size(293, 26);
             this.mnuMesas.Text = "Mesas (CUS-15)";
             this.mnuMesas.Click += new System.EventHandler(this.mnuMesas_Click);
             // 
             // mnuTrabajadores
             // 
             this.mnuTrabajadores.Name = "mnuTrabajadores";
-            this.mnuTrabajadores.Size = new System.Drawing.Size(232, 22);
+            this.mnuTrabajadores.Size = new System.Drawing.Size(293, 26);
             this.mnuTrabajadores.Text = "Trabajadores (CUS-16)";
             this.mnuTrabajadores.Click += new System.EventHandler(this.mnuTrabajadores_Click);
             // 
             // mnuUnidades
             // 
             this.mnuUnidades.Name = "mnuUnidades";
-            this.mnuUnidades.Size = new System.Drawing.Size(232, 22);
+            this.mnuUnidades.Size = new System.Drawing.Size(293, 26);
             this.mnuUnidades.Text = "Unidades de medida (CUS-17)";
             this.mnuUnidades.Click += new System.EventHandler(this.mnuUnidades_Click);
             // 
             // sepMantenedores
             // 
             this.sepMantenedores.Name = "sepMantenedores";
-            this.sepMantenedores.Size = new System.Drawing.Size(229, 6);
+            this.sepMantenedores.Size = new System.Drawing.Size(290, 6);
             // 
             // mnuUsuarios
             // 
             this.mnuUsuarios.Name = "mnuUsuarios";
-            this.mnuUsuarios.Size = new System.Drawing.Size(232, 22);
+            this.mnuUsuarios.Size = new System.Drawing.Size(293, 26);
             this.mnuUsuarios.Text = "Usuarios y perfiles (CUS-18)";
             this.mnuUsuarios.Click += new System.EventHandler(this.mnuUsuarios_Click);
             // 
@@ -263,27 +266,27 @@ namespace CapaPresentacion
             this.mnuConsultaCobros,
             this.mnuConsultaAbastecimiento});
             this.mnuConsultas.Name = "mnuConsultas";
-            this.mnuConsultas.Size = new System.Drawing.Size(71, 20);
+            this.mnuConsultas.Size = new System.Drawing.Size(86, 24);
             this.mnuConsultas.Text = "C&onsultas";
             // 
             // mnuConsultaPedidos
             // 
             this.mnuConsultaPedidos.Name = "mnuConsultaPedidos";
-            this.mnuConsultaPedidos.Size = new System.Drawing.Size(259, 22);
+            this.mnuConsultaPedidos.Size = new System.Drawing.Size(323, 26);
             this.mnuConsultaPedidos.Text = "Consultar pedidos (CUS-19)";
             this.mnuConsultaPedidos.Click += new System.EventHandler(this.mnuConsultaPedidos_Click);
             // 
             // mnuConsultaCobros
             // 
             this.mnuConsultaCobros.Name = "mnuConsultaCobros";
-            this.mnuConsultaCobros.Size = new System.Drawing.Size(259, 22);
+            this.mnuConsultaCobros.Size = new System.Drawing.Size(323, 26);
             this.mnuConsultaCobros.Text = "Consultar cobros (CUS-20)";
             this.mnuConsultaCobros.Click += new System.EventHandler(this.mnuConsultaCobros_Click);
             // 
             // mnuConsultaAbastecimiento
             // 
             this.mnuConsultaAbastecimiento.Name = "mnuConsultaAbastecimiento";
-            this.mnuConsultaAbastecimiento.Size = new System.Drawing.Size(259, 22);
+            this.mnuConsultaAbastecimiento.Size = new System.Drawing.Size(323, 26);
             this.mnuConsultaAbastecimiento.Text = "Consultar abastecimiento (CUS-21)";
             this.mnuConsultaAbastecimiento.Click += new System.EventHandler(this.mnuConsultaAbastecimiento_Click);
             // 
@@ -293,57 +296,59 @@ namespace CapaPresentacion
             this.mnuCerrarSesion,
             this.mnuSalir});
             this.mnuSesion.Name = "mnuSesion";
-            this.mnuSesion.Size = new System.Drawing.Size(53, 20);
+            this.mnuSesion.Size = new System.Drawing.Size(66, 24);
             this.mnuSesion.Text = "S&esion";
             // 
             // mnuCerrarSesion
             // 
             this.mnuCerrarSesion.Name = "mnuCerrarSesion";
-            this.mnuCerrarSesion.Size = new System.Drawing.Size(158, 22);
+            this.mnuCerrarSesion.Size = new System.Drawing.Size(200, 26);
             this.mnuCerrarSesion.Text = "Cerrar sesion";
             this.mnuCerrarSesion.Click += new System.EventHandler(this.mnuCerrarSesion_Click);
             // 
             // mnuSalir
             // 
             this.mnuSalir.Name = "mnuSalir";
-            this.mnuSalir.Size = new System.Drawing.Size(158, 22);
+            this.mnuSalir.Size = new System.Drawing.Size(200, 26);
             this.mnuSalir.Text = "Salir del sistema";
             this.mnuSalir.Click += new System.EventHandler(this.mnuSalir_Click);
             // 
             // barraEstado
             // 
+            this.barraEstado.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.barraEstado.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.lblUsuarioSesion,
             this.lblSeparador,
             this.lblPerfilesSesion,
-            this.lblFecha});
-            this.barraEstado.Location = new System.Drawing.Point(0, 578);
+            this.lblFecha,
+            this.toolStripStatusLabel1});
+            this.barraEstado.Location = new System.Drawing.Point(0, 574);
             this.barraEstado.Name = "barraEstado";
-            this.barraEstado.Size = new System.Drawing.Size(1000, 22);
+            this.barraEstado.Size = new System.Drawing.Size(1000, 26);
             this.barraEstado.TabIndex = 1;
             // 
             // lblUsuarioSesion
             // 
             this.lblUsuarioSesion.Name = "lblUsuarioSesion";
-            this.lblUsuarioSesion.Size = new System.Drawing.Size(47, 17);
+            this.lblUsuarioSesion.Size = new System.Drawing.Size(59, 20);
             this.lblUsuarioSesion.Text = "Usuario";
             // 
             // lblSeparador
             // 
             this.lblSeparador.Name = "lblSeparador";
-            this.lblSeparador.Size = new System.Drawing.Size(10, 17);
+            this.lblSeparador.Size = new System.Drawing.Size(13, 20);
             this.lblSeparador.Text = "|";
             // 
             // lblPerfilesSesion
             // 
             this.lblPerfilesSesion.Name = "lblPerfilesSesion";
-            this.lblPerfilesSesion.Size = new System.Drawing.Size(45, 17);
+            this.lblPerfilesSesion.Size = new System.Drawing.Size(56, 20);
             this.lblPerfilesSesion.Text = "Perfiles";
             // 
             // lblFecha
             // 
             this.lblFecha.Name = "lblFecha";
-            this.lblFecha.Size = new System.Drawing.Size(883, 17);
+            this.lblFecha.Size = new System.Drawing.Size(667, 20);
             this.lblFecha.Spring = true;
             this.lblFecha.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
@@ -353,7 +358,7 @@ namespace CapaPresentacion
             this.pnlBienvenida.Controls.Add(this.lblNombreSistema);
             this.pnlBienvenida.Controls.Add(this.lblDescripcion);
             this.pnlBienvenida.Dock = System.Windows.Forms.DockStyle.Top;
-            this.pnlBienvenida.Location = new System.Drawing.Point(0, 24);
+            this.pnlBienvenida.Location = new System.Drawing.Point(0, 28);
             this.pnlBienvenida.Name = "pnlBienvenida";
             this.pnlBienvenida.Size = new System.Drawing.Size(1000, 80);
             this.pnlBienvenida.TabIndex = 2;
@@ -365,7 +370,7 @@ namespace CapaPresentacion
             this.lblNombreSistema.ForeColor = System.Drawing.Color.White;
             this.lblNombreSistema.Location = new System.Drawing.Point(24, 14);
             this.lblNombreSistema.Name = "lblNombreSistema";
-            this.lblNombreSistema.Size = new System.Drawing.Size(222, 32);
+            this.lblNombreSistema.Size = new System.Drawing.Size(275, 41);
             this.lblNombreSistema.TabIndex = 0;
             this.lblNombreSistema.Text = "Sistema Don Willy";
             // 
@@ -375,27 +380,44 @@ namespace CapaPresentacion
             this.lblDescripcion.ForeColor = System.Drawing.Color.Gainsboro;
             this.lblDescripcion.Location = new System.Drawing.Point(27, 52);
             this.lblDescripcion.Name = "lblDescripcion";
-            this.lblDescripcion.Size = new System.Drawing.Size(397, 15);
+            this.lblDescripcion.Size = new System.Drawing.Size(498, 20);
             this.lblDescripcion.TabIndex = 1;
             this.lblDescripcion.Text = "Servicio de alimentacion: solicitudes, atencion, cobranza y abastecimiento";
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pictureBox1.Dock = System.Windows.Forms.DockStyle.Left;
             this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-            this.pictureBox1.Location = new System.Drawing.Point(0, 104);
+            this.pictureBox1.Location = new System.Drawing.Point(0, 108);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(1000, 474);
+            this.pictureBox1.Size = new System.Drawing.Size(280, 466);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox1.TabIndex = 4;
             this.pictureBox1.TabStop = false;
             this.pictureBox1.Click += new System.EventHandler(this.pictureBox1_Click);
+            // 
+            // pnlContenido
+            // 
+            this.pnlContenido.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(245)))), ((int)(((byte)(240)))), ((int)(((byte)(235)))));
+            this.pnlContenido.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.pnlContenido.Location = new System.Drawing.Point(280, 108);
+            this.pnlContenido.Name = "pnlContenido";
+            this.pnlContenido.Padding = new System.Windows.Forms.Padding(10);
+            this.pnlContenido.Size = new System.Drawing.Size(720, 466);
+            this.pnlContenido.TabIndex = 6;
+            // 
+            // toolStripStatusLabel1
+            // 
+            this.toolStripStatusLabel1.Name = "toolStripStatusLabel1";
+            this.toolStripStatusLabel1.Size = new System.Drawing.Size(151, 20);
+            this.toolStripStatusLabel1.Text = "toolStripStatusLabel1";
             // 
             // FrmPrincipal
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(247)))), ((int)(((byte)(244)))), ((int)(((byte)(240)))));
             this.ClientSize = new System.Drawing.Size(1000, 600);
+            this.Controls.Add(this.pnlContenido);
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.pnlBienvenida);
             this.Controls.Add(this.barraEstado);
@@ -462,5 +484,7 @@ namespace CapaPresentacion
         private System.Windows.Forms.Label lblNombreSistema;
         private System.Windows.Forms.Label lblDescripcion;
         private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.Panel pnlContenido;
+        private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabel1;
     }
 }

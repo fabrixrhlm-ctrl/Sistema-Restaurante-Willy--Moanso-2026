@@ -1,4 +1,4 @@
-namespace CapaPresentacion
+﻿namespace CapaPresentacion
 {
     partial class FrmConsultaCobros
     {
@@ -34,36 +34,34 @@ namespace CapaPresentacion
             this.lblTotal = new System.Windows.Forms.Label();
             this.lblNota = new System.Windows.Forms.Label();
             this.btnSalir = new System.Windows.Forms.Button();
-            ((System.ComponentModel.ISupportInitialize)(this.dgvResultados)).BeginInit();
             this.pnlTitulo.SuspendLayout();
             this.grpFiltros.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvResultados)).BeginInit();
             this.SuspendLayout();
             // 
             // pnlTitulo
             // 
-            this.pnlTitulo.Dock = System.Windows.Forms.DockStyle.Top;
-            this.pnlTitulo.BackColor = System.Drawing.Color.FromArgb(122, 46, 22);
-            this.pnlTitulo.Height = 48;
-            this.pnlTitulo.Name = "pnlTitulo";
+            this.pnlTitulo.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(122)))), ((int)(((byte)(46)))), ((int)(((byte)(22)))));
             this.pnlTitulo.Controls.Add(this.lblTitulo);
+            this.pnlTitulo.Dock = System.Windows.Forms.DockStyle.Top;
+            this.pnlTitulo.Location = new System.Drawing.Point(0, 0);
+            this.pnlTitulo.Name = "pnlTitulo";
+            this.pnlTitulo.Size = new System.Drawing.Size(960, 48);
+            this.pnlTitulo.TabIndex = 0;
             // 
             // lblTitulo
             // 
             this.lblTitulo.AutoSize = true;
-            this.lblTitulo.ForeColor = System.Drawing.Color.White;
             this.lblTitulo.Font = new System.Drawing.Font("Segoe UI", 14F, System.Drawing.FontStyle.Bold);
+            this.lblTitulo.ForeColor = System.Drawing.Color.White;
             this.lblTitulo.Location = new System.Drawing.Point(15, 12);
             this.lblTitulo.Name = "lblTitulo";
-            this.lblTitulo.Text = "Consultar cobros (CUS-20)";
+            this.lblTitulo.Size = new System.Drawing.Size(351, 32);
             this.lblTitulo.TabIndex = 0;
+            this.lblTitulo.Text = "💰Consultar cobros (CUS-20)";
             // 
             // grpFiltros
             // 
-            this.grpFiltros.Location = new System.Drawing.Point(20, 62);
-            this.grpFiltros.Name = "grpFiltros";
-            this.grpFiltros.Size = new System.Drawing.Size(920, 90);
-            this.grpFiltros.Text = "  Filtros  ";
-            this.grpFiltros.TabIndex = 1;
             this.grpFiltros.Controls.Add(this.lblDesde);
             this.grpFiltros.Controls.Add(this.dtpDesde);
             this.grpFiltros.Controls.Add(this.lblHasta);
@@ -73,21 +71,28 @@ namespace CapaPresentacion
             this.grpFiltros.Controls.Add(this.lblCajera);
             this.grpFiltros.Controls.Add(this.cboCajera);
             this.grpFiltros.Controls.Add(this.btnConsultar);
+            this.grpFiltros.Location = new System.Drawing.Point(20, 62);
+            this.grpFiltros.Name = "grpFiltros";
+            this.grpFiltros.Size = new System.Drawing.Size(920, 90);
+            this.grpFiltros.TabIndex = 1;
+            this.grpFiltros.TabStop = false;
+            this.grpFiltros.Text = "  Filtros  ";
             // 
             // lblDesde
             // 
             this.lblDesde.AutoSize = true;
             this.lblDesde.Location = new System.Drawing.Point(15, 33);
             this.lblDesde.Name = "lblDesde";
-            this.lblDesde.Text = "Desde:";
+            this.lblDesde.Size = new System.Drawing.Size(54, 20);
             this.lblDesde.TabIndex = 2;
+            this.lblDesde.Text = "Desde:";
             // 
             // dtpDesde
             // 
             this.dtpDesde.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtpDesde.Location = new System.Drawing.Point(60, 29);
+            this.dtpDesde.Location = new System.Drawing.Point(69, 29);
             this.dtpDesde.Name = "dtpDesde";
-            this.dtpDesde.Size = new System.Drawing.Size(110, 23);
+            this.dtpDesde.Size = new System.Drawing.Size(110, 27);
             this.dtpDesde.TabIndex = 3;
             // 
             // lblHasta
@@ -95,120 +100,130 @@ namespace CapaPresentacion
             this.lblHasta.AutoSize = true;
             this.lblHasta.Location = new System.Drawing.Point(185, 33);
             this.lblHasta.Name = "lblHasta";
-            this.lblHasta.Text = "Hasta:";
+            this.lblHasta.Size = new System.Drawing.Size(50, 20);
             this.lblHasta.TabIndex = 4;
+            this.lblHasta.Text = "Hasta:";
             // 
             // dtpHasta
             // 
             this.dtpHasta.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtpHasta.Location = new System.Drawing.Point(230, 29);
+            this.dtpHasta.Location = new System.Drawing.Point(241, 30);
             this.dtpHasta.Name = "dtpHasta";
-            this.dtpHasta.Size = new System.Drawing.Size(110, 23);
+            this.dtpHasta.Size = new System.Drawing.Size(110, 27);
             this.dtpHasta.TabIndex = 5;
             // 
             // lblMedio
             // 
             this.lblMedio.AutoSize = true;
-            this.lblMedio.Location = new System.Drawing.Point(360, 33);
+            this.lblMedio.Location = new System.Drawing.Point(374, 33);
             this.lblMedio.Name = "lblMedio";
-            this.lblMedio.Text = "Medio de pago:";
+            this.lblMedio.Size = new System.Drawing.Size(115, 20);
             this.lblMedio.TabIndex = 6;
+            this.lblMedio.Text = "Medio de pago:";
             // 
             // cboMedio
             // 
             this.cboMedio.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cboMedio.FormattingEnabled = true;
-            this.cboMedio.Location = new System.Drawing.Point(455, 29);
+            this.cboMedio.Location = new System.Drawing.Point(495, 29);
             this.cboMedio.Name = "cboMedio";
-            this.cboMedio.Size = new System.Drawing.Size(120, 23);
+            this.cboMedio.Size = new System.Drawing.Size(120, 28);
             this.cboMedio.TabIndex = 7;
             // 
             // lblCajera
             // 
             this.lblCajera.AutoSize = true;
-            this.lblCajera.Location = new System.Drawing.Point(595, 33);
+            this.lblCajera.Location = new System.Drawing.Point(638, 33);
             this.lblCajera.Name = "lblCajera";
-            this.lblCajera.Text = "Cajera:";
+            this.lblCajera.Size = new System.Drawing.Size(54, 20);
             this.lblCajera.TabIndex = 8;
+            this.lblCajera.Text = "Cajera:";
             // 
             // cboCajera
             // 
             this.cboCajera.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList;
             this.cboCajera.FormattingEnabled = true;
-            this.cboCajera.Location = new System.Drawing.Point(645, 29);
+            this.cboCajera.Location = new System.Drawing.Point(707, 31);
             this.cboCajera.Name = "cboCajera";
-            this.cboCajera.Size = new System.Drawing.Size(240, 23);
+            this.cboCajera.Size = new System.Drawing.Size(207, 28);
             this.cboCajera.TabIndex = 9;
             // 
             // btnConsultar
             // 
-            this.btnConsultar.UseVisualStyleBackColor = true;
-            this.btnConsultar.Location = new System.Drawing.Point(15, 56);
+            this.btnConsultar.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnConsultar.Location = new System.Drawing.Point(6, 68);
             this.btnConsultar.Name = "btnConsultar";
             this.btnConsultar.Size = new System.Drawing.Size(120, 26);
-            this.btnConsultar.Text = "Consultar";
             this.btnConsultar.TabIndex = 10;
+            this.btnConsultar.Text = "Consultar🔍";
+            this.btnConsultar.UseVisualStyleBackColor = true;
             this.btnConsultar.Click += new System.EventHandler(this.btnConsultar_Click);
             // 
             // dgvResultados
             // 
             this.dgvResultados.AllowUserToAddRows = false;
             this.dgvResultados.AllowUserToDeleteRows = false;
-            this.dgvResultados.ReadOnly = true;
-            this.dgvResultados.MultiSelect = false;
-            this.dgvResultados.RowHeadersVisible = false;
-            this.dgvResultados.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.dgvResultados.AllowUserToResizeRows = false;
             this.dgvResultados.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.Fill;
             this.dgvResultados.BackgroundColor = System.Drawing.Color.White;
-            this.dgvResultados.AllowUserToResizeRows = false;
+            this.dgvResultados.ColumnHeadersHeight = 29;
             this.dgvResultados.Location = new System.Drawing.Point(20, 162);
+            this.dgvResultados.MultiSelect = false;
             this.dgvResultados.Name = "dgvResultados";
+            this.dgvResultados.ReadOnly = true;
+            this.dgvResultados.RowHeadersVisible = false;
+            this.dgvResultados.RowHeadersWidth = 51;
+            this.dgvResultados.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
             this.dgvResultados.Size = new System.Drawing.Size(920, 340);
             this.dgvResultados.TabIndex = 11;
             // 
             // lblTotalTxt
             // 
             this.lblTotalTxt.AutoSize = true;
-            this.lblTotalTxt.Location = new System.Drawing.Point(20, 516);
+            this.lblTotalTxt.Location = new System.Drawing.Point(-2, 518);
             this.lblTotalTxt.Name = "lblTotalTxt";
-            this.lblTotalTxt.Text = "Total recaudado (S/):";
+            this.lblTotalTxt.Size = new System.Drawing.Size(148, 20);
             this.lblTotalTxt.TabIndex = 12;
+            this.lblTotalTxt.Text = "Total recaudado (S/):";
             // 
             // lblTotal
             // 
-            this.lblTotal.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
-            this.lblTotal.AutoSize = false;
-            this.lblTotal.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.lblTotal.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-            this.lblTotal.Size = new System.Drawing.Size(120, 24);
-            this.lblTotal.Location = new System.Drawing.Point(150, 512);
+            this.lblTotal.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold);
+            this.lblTotal.Location = new System.Drawing.Point(152, 518);
             this.lblTotal.Name = "lblTotal";
-            this.lblTotal.Text = "0.00";
+            this.lblTotal.Size = new System.Drawing.Size(120, 24);
             this.lblTotal.TabIndex = 13;
+            this.lblTotal.Text = "0.00";
+            this.lblTotal.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // lblNota
             // 
-            this.lblNota.AutoSize = false;
-            this.lblNota.Size = new System.Drawing.Size(540, 20);
-            this.lblNota.ForeColor = System.Drawing.Color.FromArgb(110, 110, 110);
-            this.lblNota.Location = new System.Drawing.Point(290, 514);
+            this.lblNota.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(110)))), ((int)(((byte)(110)))), ((int)(((byte)(110)))));
+            this.lblNota.Location = new System.Drawing.Point(294, 508);
             this.lblNota.Name = "lblNota";
-            this.lblNota.Text = "Suma los importes aplicados y excluye el vuelto. No es un reporte contable ni tributario.";
+            this.lblNota.Size = new System.Drawing.Size(540, 61);
             this.lblNota.TabIndex = 14;
+            this.lblNota.Text = "Suma los importes aplicados y excluye el vuelto. No es un reporte contable ni tri" +
+    "butario.";
             // 
             // btnSalir
             // 
-            this.btnSalir.UseVisualStyleBackColor = true;
+            this.btnSalir.DialogResult = System.Windows.Forms.DialogResult.Cancel;
             this.btnSalir.Location = new System.Drawing.Point(840, 508);
             this.btnSalir.Name = "btnSalir";
             this.btnSalir.Size = new System.Drawing.Size(100, 30);
-            this.btnSalir.Text = "Salir";
             this.btnSalir.TabIndex = 15;
+            this.btnSalir.Text = "Salir";
+            this.btnSalir.UseVisualStyleBackColor = true;
             this.btnSalir.Click += new System.EventHandler(this.btnSalir_Click);
             // 
             // FrmConsultaCobros
             // 
+            this.AcceptButton = this.btnConsultar;
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
+            this.BackColor = System.Drawing.Color.White;
+            this.CancelButton = this.btnSalir;
             this.ClientSize = new System.Drawing.Size(960, 556);
             this.Controls.Add(this.pnlTitulo);
             this.Controls.Add(this.grpFiltros);
@@ -218,22 +233,20 @@ namespace CapaPresentacion
             this.Controls.Add(this.lblNota);
             this.Controls.Add(this.btnSalir);
             this.Font = new System.Drawing.Font("Segoe UI", 9F);
-            this.Name = "FrmConsultaCobros";
-            this.Text = "Consultar cobros (CUS-20)";
-            this.AcceptButton = this.btnConsultar;
-            this.CancelButton = this.btnSalir;
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
-            this.MaximizeBox = false;
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-            this.BackColor = System.Drawing.Color.White;
+            this.MaximizeBox = false;
+            this.Name = "FrmConsultaCobros";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterParent;
+            this.Text = "Consultar cobros (CUS-20)";
             this.Load += new System.EventHandler(this.FrmConsultaCobros_Load);
-            ((System.ComponentModel.ISupportInitialize)(this.dgvResultados)).EndInit();
             this.pnlTitulo.ResumeLayout(false);
             this.pnlTitulo.PerformLayout();
             this.grpFiltros.ResumeLayout(false);
             this.grpFiltros.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.dgvResultados)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
+
         }
 
         #endregion
