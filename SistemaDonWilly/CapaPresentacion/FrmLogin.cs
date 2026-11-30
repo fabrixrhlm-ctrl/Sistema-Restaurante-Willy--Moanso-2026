@@ -16,6 +16,7 @@ namespace CapaPresentacion
         {
             InitializeComponent();
             lblTitulo.Text = "Sistema Don Willy";
+            Decoracion.Aplicar(this);
         }
 
         private void btnIngresar_Click(object sender, EventArgs e)
