@@ -24,6 +24,7 @@ namespace CapaPresentacion
             lblPerfilesSesion.Text = "Perfil: " + PerfilesTexto();
             lblFecha.Text = DateTime.Now.ToString("dddd dd/MM/yyyy");
             AplicarPermisos();
+            Decoracion.AplicarMenu(menuPrincipal, barraEstado);
 
             // Mostrar marca de agua al iniciar
             pnlContenido.Controls.Clear();
@@ -108,6 +109,7 @@ namespace CapaPresentacion
                 formulario.TopLevel = false;
                 formulario.FormBorderStyle = FormBorderStyle.None;
                 formulario.Dock = DockStyle.Fill;
+                Decoracion.Aplicar(formulario);
 
                 // Limpiar el panel central
                 pnlContenido.Controls.Clear();
